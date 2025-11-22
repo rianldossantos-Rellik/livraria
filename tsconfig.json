@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    // Código em TS fica dentro de src
+    "rootDir": "./src",
+    // (se um dia você quiser compilar pra JS, ele vai pra dist)
+    "outDir": "./dist",
+
+    // Versão de JS que o TS vai gerar
+    "target": "ES2017",
+
+    // Tipo de módulo compatível com ts-node/Node atual
+    "module": "commonjs",
+    "moduleResolution": "node",
+
+    // Regras de checagem
+    "strict": true,
+    "esModuleInterop": true,
+
+    // Pra evitar dor de cabeça com libs
+    "skipLibCheck": true
+  }
+}

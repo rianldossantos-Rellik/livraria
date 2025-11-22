@@ -1,0 +1,20 @@
+[
+  {
+    "titulo": "As Cronicas de Narnia",
+    "autor": "C. S. Lewis",
+    "isbn": "9788578270698",
+    "anoPublicacao": 1950
+  },
+  {
+    "titulo": "Dom Quixote",
+    "autor": "Miguel de Cervantes Saavedra",
+    "isbn": "9786580210626",
+    "anoPublicacao": 1605
+  },
+  {
+    "titulo": "O Corpo Fala",
+    "autor": "Pierre Weil e Roland Tompakow",
+    "isbn": "9788532602084",
+    "anoPublicacao": 2015
+  }
+]

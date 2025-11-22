@@ -1,0 +1,87 @@
+[
+  {
+    "_livro": {
+      "_titulo": "As Cronicas de Narnia",
+      "_autor": "C. S. Lewis",
+      "_isbn": "9788578270698",
+      "_anoPublicacao": 1950
+    },
+    "_membro": {
+      "_nome": "Samanta Machado",
+      "_matricula": "200034",
+      "_endereco": "Avenida Ferreira viana 5032",
+      "_telefone": "53 981764429"
+    },
+    "_dataEmprestimo": "22/11/2025",
+    "_dataDevolucao": "29/11/2025",
+    "_devolvido": true
+  },
+  {
+    "_livro": {
+      "_titulo": "As Cronicas de Narnia",
+      "_autor": "C. S. Lewis",
+      "_isbn": "9788578270698",
+      "_anoPublicacao": 1950
+    },
+    "_membro": {
+      "_nome": "Eduardo Silveira",
+      "_matricula": "300054",
+      "_endereco": "ALmirante landim 401",
+      "_telefone": "53 999788756"
+    },
+    "_dataEmprestimo": "14/11/2025",
+    "_dataDevolucao": "21/11/2025",
+    "_devolvido": true
+  },
+  {
+    "_livro": {
+      "_titulo": "As Cronicas de Narnia",
+      "_autor": "C. S. Lewis",
+      "_isbn": "9788578270698",
+      "_anoPublicacao": 1950
+    },
+    "_membro": {
+      "_nome": "Eduardo Silveira",
+      "_matricula": "300054",
+      "_endereco": "ALmirante landim 401",
+      "_telefone": "53 999788756"
+    },
+    "_dataEmprestimo": "",
+    "_dataDevolucao": "",
+    "_devolvido": false
+  },
+  {
+    "_livro": {
+      "_titulo": "O Corpo Fala",
+      "_autor": "Pierre Weil e Roland Tompakow",
+      "_isbn": "9788532602084",
+      "_anoPublicacao": 2015
+    },
+    "_membro": {
+      "_nome": "Eduardo Silveira",
+      "_matricula": "300054",
+      "_endereco": "ALmirante landim 401",
+      "_telefone": "53 999788756"
+    },
+    "_dataEmprestimo": "25/10/2025",
+    "_dataDevolucao": "03/11/2025",
+    "_devolvido": true
+  },
+  {
+    "_livro": {
+      "_titulo": "Dom Quixote",
+      "_autor": "Miguel de Cervantes Saavedra",
+      "_isbn": "9786580210626",
+      "_anoPublicacao": 1605
+    },
+    "_membro": {
+      "_nome": "Antony Oliveira",
+      "_matricula": "500084",
+      "_endereco": "Caetano Gotuzzo 301",
+      "_telefone": "53 984243955"
+    },
+    "_dataEmprestimo": "15/09/2025",
+    "_dataDevolucao": "22/09/2025",
+    "_devolvido": true
+  }
+]

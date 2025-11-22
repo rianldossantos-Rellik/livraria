@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "Eduardo Silveira",
+    "matricula": "300054",
+    "endereco": "ALmirante landim 401",
+    "telefone": "53 999788756"
+  },
+  {
+    "nome": "Samanta Machado",
+    "matricula": "200034",
+    "endereco": "Avenida Ferreira viana 5032",
+    "telefone": "53 981764429"
+  },
+  {
+    "nome": "Antony Oliveira",
+    "matricula": "500084",
+    "endereco": "Caetano Gotuzzo 301",
+    "telefone": "53 984243955"
+  }
+]
