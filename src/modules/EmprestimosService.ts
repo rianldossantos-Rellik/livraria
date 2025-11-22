@@ -28,15 +28,31 @@ export class EmprestimosService {
      * Carrega empréstimos do arquivo JSON
      */
     private carregarEmprestimos(): void {
-        this.emprestimos = carregarJson<Emprestimo>(emprestimosFile).map(e =>
-            new Emprestimo(
-                new Livro(e.livro.titulo, e.livro.autor, e.livro.isbn, e.livro.anoPublicacao),
-                new Membro(e.membro.nome, e.membro.matricula, e.membro.endereco, e.membro.telefone),
-                e.dataEmprestimo,
-                e.dataDevolucao,
-                e.devolvido
-            )
-        );
+        this.emprestimos = carregarJson<any>(emprestimosFile).map(e => {
+            const livroData = (e.livro ?? e._livro) || {};
+            const membroData = (e.membro ?? e._membro) || {};
+            const dataEmprestimo = e.dataEmprestimo ?? e._dataEmprestimo ?? "";
+            const dataDevolucao = e.dataDevolucao ?? e._dataDevolucao ?? "";
+            const devolvido = e.devolvido ?? e._devolvido ?? false;
+
+            const titulo = livroData.titulo ?? livroData._titulo ?? "";
+            const autor = livroData.autor ?? livroData._autor ?? "";
+            const isbn = livroData.isbn ?? livroData._isbn ?? "";
+            const anoPublicacao = livroData.anoPublicacao ?? livroData._anoPublicacao ?? 0;
+
+            const nome = membroData.nome ?? membroData._nome ?? "";
+            const matricula = membroData.matricula ?? membroData._matricula ?? "";
+            const endereco = membroData.endereco ?? membroData._endereco ?? "";
+            const telefone = membroData.telefone ?? membroData._telefone ?? "";
+
+            return new Emprestimo(
+                new Livro(titulo, autor, isbn, anoPublicacao),
+                new Membro(nome, matricula, endereco, telefone),
+                dataEmprestimo,
+                dataDevolucao,
+                devolvido
+            );
+        });
     }
 
     /**

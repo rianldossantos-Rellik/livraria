@@ -1,7 +1,7 @@
 import promptSync from "prompt-sync";
-import { LivrosService } from "../modulos/LivrosService";
-import { MembrosService } from "../modulos/MembrosService";
-import { EmprestimosService } from "../modulos/EmprestimosService";
+import { LivrosService } from "../modules/LivrosService";
+import { MembrosService } from "../modules/MembrosService";
+import { EmprestimosService } from "../modules/EmprestimosService";
 import { Livro } from "../Livro";
 import { Membro } from "../Membro";
 import { Emprestimo } from "../Emprestimo";
